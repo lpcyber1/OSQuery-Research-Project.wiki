@@ -1,7 +1,7 @@
-## OSQuery Install to Wazuh
-
 * Start off in the Wazuh dashboard by heading to Settings > Modules > to enable OSQuery 
 ![image](https://github.com/lpcyber1/OSQuery-Research-Project/assets/90532149/e2f53c36-1fe3-4fdf-90f3-353700a70ee1)
+
+## Installing OSquery to Web01
 
 * Move over to Web01 where we will be installing the OSquery client. Run the following commands
 
@@ -22,10 +22,10 @@
 
 ### Wazuh OSQuery Config File
 
-## Installing OSquery to Web01
+
 
 ### Client Config File
 
 
 ### Sources:
-
+[OSQuery integration with Wazuh](https://documentation.wazuh.com/current/user-manual/capabilities/malware-detection/osquery.html)
