@@ -1,1 +1,1 @@
-s
+[s](https://github.com/lpcyber1/OSQuery-Research-Project/wiki)
