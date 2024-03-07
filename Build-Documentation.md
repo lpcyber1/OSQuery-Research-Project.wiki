@@ -58,9 +58,26 @@
 * Start off in the Wazuh dashboard by heading to Settings > Modules > to enable OSQuery 
 ![image](https://github.com/lpcyber1/OSQuery-Research-Project/assets/90532149/e2f53c36-1fe3-4fdf-90f3-353700a70ee1)
 
-* 
+* Next go over to the Wazuh dashboard and navigate to Management > Groups and click the edit icon on the Linux group config 
 
+![image](https://github.com/lpcyber1/OSQuery-Research-Project/assets/90532149/a075bebe-f5f2-496b-9dbe-fc8c4dbe58fd)
 
+![image](https://github.com/lpcyber1/OSQuery-Research-Project/assets/90532149/a3e76563-57ca-4b4c-8863-4453a2e92a9c)
+
+* Add the following to the agent config file
+
+```
+    <wodle name="osquery">
+        <disabled>no</disabled>
+        <run_daemon>yes</run_daemon>
+        <bin_path>/usr/bin</bin_path>
+        <log_path>/var/log/osquery/osqueryd.results.log</log_path>
+        <config_path>/etc/osquery/osquery.conf</config_path>
+        <add_labels>no</add_labels>
+    </wodle>
+```
+
+* Restart the Wazuh agent on Web01 after this
 
 ### Sources:
 [OSQuery integration with Wazuh](https://documentation.wazuh.com/current/user-manual/capabilities/malware-detection/osquery.html)
