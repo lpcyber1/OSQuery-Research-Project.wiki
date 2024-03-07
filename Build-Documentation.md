@@ -2,7 +2,7 @@
 
 * Move over to Web01 where we will be installing the OSquery client. Run the following commands
 
-`curl -L https://pkg.osquery.io/rpm/GPG | tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery`
+`curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery`
 
 `sudo yum install yum-utils -y`
 
@@ -18,7 +18,7 @@
 
 * Change the `/etc/osquery/osquery.conf file` to this:
 
-
+```
 "options": {
         "config_plugin": "filesystem",
         "logger_plugin": "filesystem",
@@ -51,7 +51,7 @@
         "ossec-rootkit": "/opt/osquery/share/osquery/packs/ossec-rootkit.conf"
     }
 }
-
+```
 
 ## Configuring OSQuery in Wazuh
 
