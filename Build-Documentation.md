@@ -64,3 +64,5 @@
 
 ### Sources:
 [OSQuery integration with Wazuh](https://documentation.wazuh.com/current/user-manual/capabilities/malware-detection/osquery.html)
+
+[Wazuh server config file ](https://documentation.wazuh.com/current/user-manual/reference/ossec-conf/wodle-osquery.html)
