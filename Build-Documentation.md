@@ -84,4 +84,4 @@
 
 [Wazuh server config file ](https://documentation.wazuh.com/current/user-manual/reference/ossec-conf/wodle-osquery.html)
 
-[OSquery Setup] (https://github.com/IronMansDaughter/Sec-350/wiki/OSquery-Setup:)
+[OSquery Setup](https://github.com/IronMansDaughter/Sec-350/wiki/OSquery-Setup:)
