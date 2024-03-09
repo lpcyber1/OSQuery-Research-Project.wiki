@@ -87,7 +87,7 @@
     </wodle>
 ```
 
-* Restart the Wazuh agent on Web01 after this
+* Restart the Wazuh agent and OSQuery on Web01 after this
 
 ### Sources:
 [OSQuery integration with Wazuh](https://documentation.wazuh.com/current/user-manual/capabilities/malware-detection/osquery.html)
