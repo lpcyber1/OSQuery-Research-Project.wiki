@@ -28,12 +28,37 @@
     "schedule": {
         "system_info": {
         "query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",
-        "interval": 60
+        "interval": 60,
+        "description": "pulling important sysinfo down"
         },
     "processes_binding_to_ports": {
         "query": "SELECT DISTINCT process.name, listening.port, listening.address, process.pid FROM processes AS process JOIN listening_ports AS listening ON process.pid = listening.pid;",
-        "interval": 60
+        "interval": 60,
+        "description": "pulling processes and ports"
+        },
+    "users": {
+	"query": "SELECT * FROM users;",
+        "interval": 60,
+        "description": "pulling all users"
+        },
+    "logged_in_users": {
+        "query": "SELECT * FROM logged_in_users;",
+        "interval": 60,
+        "description": "pulling all logged in users"
+        },
+    "uptime": {
+        "query": "SELECT * FROM uptime",
+        "interval": 60,
+        "description": "pulling uptime"
         }
+    },
+    "packs": {
+	"osquery-monitoring": "/opt/osquery/share/osquery/packs/osquery-monitoring.conf",
+        "incident-response": "/opt/osquery/share/osquery/packs/incident-response.conf",
+        "it-compliance": "/opt/osquery/share/osquery/packs/it-compliance.conf",
+        "vuln-management": "/opt/osquery/share/osquery/packs/vuln-management.conf",
+        "hardware-monitoring": "/opt/osquery/share/osquery/packs/hardware-monitoring.conf",
+        "ossec-rootkit": "/opt/osquery/share/osquery/packs/ossec-rootkit.conf"
     }
 }
 ```
