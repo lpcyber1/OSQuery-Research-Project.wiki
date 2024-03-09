@@ -74,6 +74,10 @@
 
 ![image](https://github.com/lpcyber1/OSQuery-Research-Project/assets/90532149/a3e76563-57ca-4b4c-8863-4453a2e92a9c)
 
+* Add this to your config file for the agents 
+
+![image](https://github.com/lpcyber1/OSQuery-Research-Project/assets/90532149/dcc76a7a-69e1-4e0f-8a54-682d6600a777)
+
 * In the section of on web01 `/var/ossec/etc/ossec.conf` change the disable section from `yes` to `no`
 
 ```
