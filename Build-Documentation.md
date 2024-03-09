@@ -74,7 +74,7 @@
 
 ![image](https://github.com/lpcyber1/OSQuery-Research-Project/assets/90532149/a3e76563-57ca-4b4c-8863-4453a2e92a9c)
 
-* Add the following to the agent config file
+* In the section of on web01 `/var/ossec/etc/ossec.conf` change the disable section from `yes` to `no`
 
 ```
     <wodle name="osquery">
